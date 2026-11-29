@@ -34,7 +34,7 @@ public class GenerosBean {
 
     @Override
     public String toString() {
-        return " codGenero=" + codGenero + " nomeGenero=" + nomeGenero;
+        return " codGenero= " + codGenero + " nomeGenero= " + nomeGenero;
     }
     
 }

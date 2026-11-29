@@ -75,10 +75,10 @@ public class EmprestamBean {
     @Override
     public String toString() {
         StringBuffer sb = new StringBuffer();
-        sb.append("CPF=" + CPF + " codExemplar=" + codExemplar + " dataRetirada=" + dataRetirada + 
-                " dataEntregue=" + dataEntregue + " dataLimite=" + dataLimite);
+        sb.append(" CPF= " + CPF + " codExemplar= " + codExemplar + " dataRetirada= " + dataRetirada + 
+                " dataEntregue= " + dataEntregue + " dataLimite= " + dataLimite);
         if(pessoa!=null)
-            sb.append(" nome=" + pessoa.getNome());
+            sb.append(" nome= " + pessoa.getNome());
         return sb.toString();
     }
     

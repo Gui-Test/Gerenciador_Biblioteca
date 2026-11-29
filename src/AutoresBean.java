@@ -34,7 +34,7 @@ public class AutoresBean {
 
     @Override
     public String toString() {
-        return "CPFAutor=" + CPFAutor + " nomeAutor=" + nomeAutor;
+        return " CPFAutor= " + CPFAutor + " nomeAutor= " + nomeAutor;
     }
     
     

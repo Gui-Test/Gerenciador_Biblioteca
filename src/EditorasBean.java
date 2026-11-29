@@ -34,7 +34,7 @@ public class EditorasBean {
 
     @Override
     public String toString() {
-        return " CNPJ=" + CNPJ + " nomeEditora=" + nomeEditora;
+        return " CNPJ= " + CNPJ + " nomeEditora= " + nomeEditora;
     }
     
     

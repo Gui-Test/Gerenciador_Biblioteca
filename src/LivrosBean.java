@@ -84,8 +84,8 @@ public class LivrosBean {
     @Override
     public String toString() {
         StringBuffer sb = new StringBuffer();
-        sb.append("codLivro=" + codLivro + " nomeLivro=" + nomeLivro + " AnoPublicacao=" + AnoPublicacao + 
-                " codGenero=" + codGenero + " codEditora=" + codEditora);
+        sb.append(" codLivro= " + codLivro + " nomeLivro= " + nomeLivro + " AnoPublicacao= " + AnoPublicacao + 
+                " codGenero= " + codGenero + " codEditora= " + codEditora);
         if(genero!=null)
             sb.append(" genero=" + genero.getNomeGenero());
         if(editora!=null)

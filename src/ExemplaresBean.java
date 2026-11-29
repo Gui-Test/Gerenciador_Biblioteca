@@ -64,10 +64,10 @@ public class ExemplaresBean {
     @Override
     public String toString() {
         StringBuffer sb = new StringBuffer();
-        sb.append("codExemplar=" + codExemplar + " estado=" + estado + " dataAquisicao=" + dataAquisicao +
-                " codLivro=" + codLivro);
+        sb.append("codExemplar= " + codExemplar + " estado= " + estado + " dataAquisicao= " + dataAquisicao +
+                " codLivro= " + codLivro);
         if(livro!=null)
-            sb.append(" nomeLivro=" + livro.getNomeLivro());
+            sb.append(" nomeLivro= " + livro.getNomeLivro());
         return sb.toString();
     }
     

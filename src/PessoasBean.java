@@ -44,7 +44,7 @@ public class PessoasBean {
 
     @Override
     public String toString() {
-        return "CPF=" + CPF + " nome=" + nome + " telefone=" + telefone;
+        return " CPF= " + CPF + " nome= " + nome + " telefone= " + telefone;
     }
     
     

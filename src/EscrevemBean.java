@@ -53,11 +53,11 @@ public class EscrevemBean {
     @Override
     public String toString() {
         StringBuffer sb = new StringBuffer();
-        sb.append("codLivro=" + codLivro + " codAutor=" + codAutor);
+        sb.append(" codLivro= " + codLivro + " codAutor= " + codAutor);
         if(livro!=null)
-            sb.append(" nomeLivro=" + livro.getNomeLivro());
+            sb.append(" nomeLivro= " + livro.getNomeLivro());
         if(autor!=null)
-            sb.append(" nomeAutor=" + autor.getNomeAutor());
+            sb.append(" nomeAutor= " + autor.getNomeAutor());
         return sb.toString();
     }
     
