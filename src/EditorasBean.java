@@ -8,19 +8,19 @@
  * @author User
  */
 public class EditorasBean {
-    private int CNPJ;
+    private long CNPJ;
     private String nomeEditora;
 
-    public EditorasBean(int CNPJ, String nomeEditora) {
+    public EditorasBean(long CNPJ, String nomeEditora) {
         this.CNPJ = CNPJ;
         this.nomeEditora = nomeEditora;
     }
     
-    public int getCNPJ() {
+    public long getCNPJ() {
         return CNPJ;
     }
 
-    public void setCNPJ(int CNPJ) {
+    public void setCNPJ(long CNPJ) {
         this.CNPJ = CNPJ;
     }
 

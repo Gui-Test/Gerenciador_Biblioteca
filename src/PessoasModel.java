@@ -22,9 +22,9 @@ public class PessoasModel {
     static void create(PessoasBean p,Connection con) throws SQLException{
         PreparedStatement st;
         st = con.prepareStatement("INSERT INTO Pessoas (CPF,nome,telefone) VALUES(?,?,?)");
-        st.setInt(1,p.getCPF());
+        st.setLong(1,p.getCPF());
         st.setString(2,p.getNome());
-        st.setInt(3,p.getTelefone());
+        st.setLong(3,p.getTelefone());
         st.execute();
         st.close();
     }
@@ -36,7 +36,7 @@ public class PessoasModel {
             String sql = "SELECT CPF,nome,telefone FROM Pessoas";
             ResultSet result = st.executeQuery(sql);
             while(result.next()) {
-                list.add(new PessoasBean(result.getInt(1),result.getString(2),result.getInt(3)));
+                list.add(new PessoasBean(result.getLong(1),result.getString(2),result.getLong(3)));
             }
         return list;
     }

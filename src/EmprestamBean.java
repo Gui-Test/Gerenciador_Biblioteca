@@ -8,15 +8,16 @@
  * @author User
  */
 public class EmprestamBean {
-    private int CPF;
+    private long CPF;
     private int codExemplar;
     private String dataRetirada;
     private String dataEntregue;
     private String dataLimite;
     
     private PessoasBean pessoa;
+    private ExemplaresBean exemplar;
 
-    public EmprestamBean(int CPF, int codExemplar, String dataRetirada, String dataEntregue, String dataLimite) {
+    public EmprestamBean(long CPF, int codExemplar, String dataRetirada, String dataEntregue, String dataLimite) {
         this.CPF = CPF;
         this.codExemplar = codExemplar;
         this.dataRetirada = dataRetirada;
@@ -24,11 +25,11 @@ public class EmprestamBean {
         this.dataLimite = dataLimite;
     }
 
-    public int getCPF() {
+    public long getCPF() {
         return CPF;
     }
 
-    public void setCPF(int CPF) {
+    public void setCPF(long CPF) {
         this.CPF = CPF;
     }
 
@@ -70,6 +71,14 @@ public class EmprestamBean {
 
     public void setPessoa(PessoasBean pessoa) {
         this.pessoa = pessoa;
+    }
+
+    public ExemplaresBean getExemplar() {
+        return exemplar;
+    }
+
+    public void setExemplar(ExemplaresBean exemplar) {
+        this.exemplar = exemplar;
     }
 
     @Override

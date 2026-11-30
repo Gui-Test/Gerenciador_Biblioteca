@@ -8,21 +8,21 @@
  * @author User
  */
 public class PessoasBean {
-    private int CPF;
+    private long CPF;
     private String nome; 
-    private int telefone;
+    private long telefone;
 
-    public PessoasBean(int CPF, String nome, int telefone) {
+    public PessoasBean(long CPF, String nome, long telefone) {
         this.CPF = CPF;
         this.nome = nome;
         this.telefone = telefone;
     }
 
-    public int getCPF() {
+    public long getCPF() {
         return CPF;
     }
 
-    public void setCPF(int CPF) {
+    public void setCPF(long CPF) {
         this.CPF = CPF;
     }
 
@@ -34,11 +34,11 @@ public class PessoasBean {
         this.nome = nome;
     }
 
-    public int getTelefone() {
+    public long getTelefone() {
         return telefone;
     }
 
-    public void setTelefone(int telefone) {
+    public void setTelefone(long telefone) {
         this.telefone = telefone;
     }
 

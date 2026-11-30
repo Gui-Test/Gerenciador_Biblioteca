@@ -25,7 +25,7 @@ public class LivrosModel {
         st.setString(2,l.getNomeLivro());
         st.setInt(3,l.getAnoPublicacao());
         st.setInt(4,l.getCodGenero());
-        st.setInt(5,l.getCodEditora());
+        st.setLong(5,l.getCodEditora());
         st.execute();
         st.close();
     }
@@ -37,7 +37,7 @@ public class LivrosModel {
             String sql = "SELECT codLivro,nomeLivro,anoPublicacao,codGenero,CNPJEditora FROM Livros";
             ResultSet result = st.executeQuery(sql);
             while(result.next()) {
-                list.add(new LivrosBean(result.getInt(1),result.getString(2),result.getInt(3),result.getInt(4),result.getInt(5)));
+                list.add(new LivrosBean(result.getInt(1),result.getString(2),result.getInt(3),result.getInt(4),result.getLong(5)));
             }
         return list;
     }

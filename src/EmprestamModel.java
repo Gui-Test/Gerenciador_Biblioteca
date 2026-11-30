@@ -22,7 +22,7 @@ public class EmprestamModel {
     static void create(EmprestamBean em,Connection con) throws SQLException{
         PreparedStatement st;
         st = con.prepareStatement("INSERT INTO Emprestam (CPF,CodExemplar,DataRetirada,DataLimite,DataEntrega) VALUES(?,?,?,?,?)");
-        st.setInt(1,em.getCPF());
+        st.setLong(1,em.getCPF());
         st.setInt(2,em.getCodExemplar());
         st.setString(3,em.getDataRetirada());
         st.setString(4,em.getDataLimite());

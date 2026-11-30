@@ -24,7 +24,7 @@ public class Conexao {
         String driver = "org.postgresql.Driver";
         String user = "postgres";
         String senha = "root";
-        String url = "jdbc:postgresql://localhost:5432/clinica";
+        String url = "jdbc:postgresql://localhost:5432/biblioteca";
 
         try {
             Class.forName(driver);

@@ -21,7 +21,7 @@ public class EditorasModel {
     static void create(EditorasBean e,Connection con) throws SQLException{
         PreparedStatement st;
         st = con.prepareStatement("INSERT INTO Editoras (CNPJ,nomeEditora) VALUES(?,?)");
-        st.setInt(1,e.getCNPJ());
+        st.setLong(1,e.getCNPJ());
         st.setString(2,e.getNomeEditora());
         st.execute();
         st.close();
@@ -34,7 +34,7 @@ public class EditorasModel {
             String sql = "SELECT CNPJ, nomeEditora FROM Editoras";
             ResultSet result = st.executeQuery(sql);
             while(result.next()) {
-                list.add(new EditorasBean(result.getInt(1),result.getString(2)));
+                list.add(new EditorasBean(result.getLong(1),result.getString(2)));
             }
         return list;
     }

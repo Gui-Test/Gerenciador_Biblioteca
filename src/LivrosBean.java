@@ -12,12 +12,12 @@ public class LivrosBean {
     private String nomeLivro;
     private int AnoPublicacao;
     private int codGenero;
-    private int codEditora;
+    private long codEditora;
     
     private GenerosBean genero;
     private EditorasBean editora;
 
-    public LivrosBean(int codLivro, String nomeLivro, int AnoPublicacao, int codGenero, int codEditora) {
+    public LivrosBean(int codLivro, String nomeLivro, int AnoPublicacao, int codGenero, long codEditora) {
         this.codLivro = codLivro;
         this.nomeLivro = nomeLivro;
         this.AnoPublicacao = AnoPublicacao;
@@ -57,11 +57,11 @@ public class LivrosBean {
         this.codGenero = codGenero;
     }
 
-    public int getCodEditora() {
+    public long getCodEditora() {
         return codEditora;
     }
 
-    public void setCodEditora(int codEditora) {
+    public void setCodEditora(long codEditora) {
         this.codEditora = codEditora;
     }
 
