@@ -26,14 +26,15 @@ public class LivrosController {
         System.out.println("Insira os dados para adicionar um Livro: ");
         System.out.print("codLivro: ");
         int codLivro = input.nextInt();
+        input.nextLine();
         System.out.print("Nome do Livro: ");
-        String nomeLivro = input.next();
-        System.out.print("Ano de Pupblicacao: ");
+        String nomeLivro = input.nextLine();
+        System.out.print("Ano de Publicacao: ");
         int anoPublicacao = input.nextInt();
+        System.out.print("CNPJ Editora: ");
+        long codEditora = input.nextLong();
         System.out.print("CodGenero: ");
         int codGenero = input.nextInt();
-        System.out.print("CNPJ Editora: ");
-        int codEditora = input.nextInt();
         System.out.print("CodAutor: ");
         int codAutor = input.nextInt();
         

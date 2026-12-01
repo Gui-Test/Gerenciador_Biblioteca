@@ -26,8 +26,9 @@ public class ExemplaresController {
         System.out.println("Insira os dados para adicionar um exemplar: ");
         System.out.print("CodExemplar: ");
         int CodExemplar = input.nextInt();
+        input.nextLine();
         System.out.print("Estado: ");
-        String estado = input.next();
+        String estado = input.nextLine();
         System.out.print("Data de Aquisicao: ");
         String dataAquisicao = input.next();
         System.out.print("CodLivro: ");

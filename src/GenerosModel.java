@@ -20,7 +20,7 @@ public class GenerosModel {
     
     static void create(GenerosBean g,Connection con) throws SQLException{
         PreparedStatement st;
-        st = con.prepareStatement("INSERT INTO Generos (CodGenero,nomeGenero) VALUES(?,?)");
+        st = con.prepareStatement("INSERT INTO Generos (CodGenero,NomeGenero) VALUES(?,?)");
         st.setInt(1,g.getCodGenero());
         st.setString(2,g.getNomeGenero());
         st.execute();
@@ -34,7 +34,7 @@ public class GenerosModel {
             String sql = "SELECT CodGenero, nomeGenero FROM Generos";
             ResultSet result = st.executeQuery(sql);
             while(result.next()) {
-                list.add(new EditorasBean(result.getInt(1),result.getString(2)));
+                list.add(new GenerosBean(result.getInt(1),result.getString(2)));
             }
         return list;
     }

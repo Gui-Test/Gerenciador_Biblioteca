@@ -8,20 +8,20 @@
  * @author User
  */
 public class AutoresBean {
-    private int CPFAutor;
+    private int CodAutor;
     private String nomeAutor;
 
-    public AutoresBean(int CPFAutor, String nomeAutor) {
-        this.CPFAutor = CPFAutor;
+    public AutoresBean(int CodAutor, String nomeAutor) {
+        this.CodAutor = CodAutor;
         this.nomeAutor = nomeAutor;
     }
 
-    public int getCPFAutor() {
-        return CPFAutor;
+    public int getCodAutor() {
+        return CodAutor;
     }
 
-    public void setCPFAutor(int CPFAutor) {
-        this.CPFAutor = CPFAutor;
+    public void setCPFAutor(int CodAutor) {
+        this.CodAutor = CodAutor;
     }
 
     public String getNomeAutor() {
@@ -34,7 +34,7 @@ public class AutoresBean {
 
     @Override
     public String toString() {
-        return " CPFAutor= " + CPFAutor + " nomeAutor= " + nomeAutor;
+        return " CodAutor= " + CodAutor + " nomeAutor= " + nomeAutor;
     }
     
     

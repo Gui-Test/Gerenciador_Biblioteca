@@ -9,6 +9,7 @@ import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
+import java.sql.Date;
 import java.util.HashSet;
 import java.util.logging.Level;
 import java.util.logging.Logger;
@@ -24,9 +25,13 @@ public class EmprestamModel {
         st = con.prepareStatement("INSERT INTO Emprestam (CPF,CodExemplar,DataRetirada,DataLimite,DataEntrega) VALUES(?,?,?,?,?)");
         st.setLong(1,em.getCPF());
         st.setInt(2,em.getCodExemplar());
-        st.setString(3,em.getDataRetirada());
-        st.setString(4,em.getDataLimite());
-        st.setString(5,em.getDataEntregue());
+        st.setDate(3,Date.valueOf(em.getDataRetirada()));
+        st.setDate(4,Date.valueOf(em.getDataLimite()));
+        if(em.getDataEntregue() != null){
+            st.setDate(5,Date.valueOf(em.getDataEntregue()));
+        }else{
+            st.setNull(5,java.sql.Types.DATE);
+        }
         st.execute();
         st.close();
     }
@@ -35,10 +40,10 @@ public class EmprestamModel {
         Statement st;
         HashSet list = new HashSet();
             st = con.createStatement();
-            String sql = "SELECT CPF,CodExemplar,DataRetirada,DataLimite,DataEntrega FROM Emprestam";
+            String sql = "SELECT CPF,CodExemplar,DataRetirada,DataEntrega,DataLimite FROM Emprestam";
             ResultSet result = st.executeQuery(sql);
             while(result.next()) {
-                list.add(new EmprestamBean(result.getInt(1),result.getInt(2),result.getString(3),result.getString(4),result.getString(5)));
+                list.add(new EmprestamBean(result.getLong(1),result.getInt(2),result.getString(3),result.getString(4),result.getString(5)));
             }
         return list;
     }

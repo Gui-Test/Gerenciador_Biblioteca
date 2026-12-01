@@ -6,7 +6,6 @@
             <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/teste%20divisao/AmbulatoriosModel.java</file>
             <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/EditorasController.java</file>
             <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/PessoasController.java</file>
-            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/EscrevemController.java</file>
             <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/EmprestamBean.java</file>
             <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/teste%20divisao/MedicosController.java</file>
             <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/teste%20divisao/MedicosModel.java</file>
@@ -15,10 +14,18 @@
             <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/LivrosController.java</file>
             <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/LivrosBean.java</file>
             <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/Principal.java</file>
-            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/PessoasBean.java</file>
-            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/PessoasModel.java</file>
-            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/EditorasModel.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/EscrevemController.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/ExemplaresBean.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/EscrevemModel.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/ExemplaresModel.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/ExemplaresController.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/GenerosController.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/GenerosModel.java</file>
             <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/LivrosModel.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/AutoresModel.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/Conexao.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/AutoresBean.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Gerenciador_Biblioteca/src/AutoresController.java</file>
         </group>
     </open-files>
 </project-private>

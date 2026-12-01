@@ -20,7 +20,7 @@ public class EscrevemModel {
     
     static void create(EscrevemBean es,Connection con) throws SQLException{
         PreparedStatement st;
-        st = con.prepareStatement("INSERT INTO Escrevem (codLivro,CPFAutor) VALUES(?,?)");
+        st = con.prepareStatement("INSERT INTO Escrevem (codLivro,CodAutor) VALUES(?,?)");
         st.setInt(1, es.getCodLivro());
         st.setInt(2,es.getCodAutor());
         st.execute();
@@ -31,7 +31,7 @@ public class EscrevemModel {
         Statement st;
         HashSet list = new HashSet();
             st = con.createStatement();
-            String sql = "SELECT Codlivro, CPFAutor FROM Escrevem";
+            String sql = "SELECT Codlivro, CodAutor FROM Escrevem";
             ResultSet result = st.executeQuery(sql);
             while(result.next()) {
                 list.add(new EscrevemBean(result.getInt(1),result.getInt(2)));

@@ -26,8 +26,9 @@ public class AutoresController {
         System.out.println("Insira os dados para adicionar um novo Autor: ");
         System.out.print("CodAutor: ");
         int codAutor = input.nextInt();
+        input.nextLine();
         System.out.print("Nome do Autor: ");
-        String nomeAutor = input.next();
+        String nomeAutor = input.nextLine();
    
         AutoresBean a = new AutoresBean(codAutor,nomeAutor);
         AutoresModel.create(a, con);

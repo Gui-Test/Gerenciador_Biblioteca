@@ -9,9 +9,11 @@ import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
+import java.sql.Date;
 import java.util.HashSet;
 import java.util.logging.Level;
 import java.util.logging.Logger;
+
 
 /**
  *
@@ -23,7 +25,7 @@ public class ExemplaresModel {
         st = con.prepareStatement("INSERT INTO Exemplares (codExemplar,estado,dataAquisicao,codLivro) VALUES(?,?,?,?)");
         st.setInt(1,ex.getCodExemplar());
         st.setString(2,ex.getEstado());
-        st.setString(3,ex.getDataAquisicao());
+        st.setDate(3,Date.valueOf(ex.getDataAquisicao()));
         st.setInt(4,ex.getCodLivro());
         st.execute();
         st.close();
