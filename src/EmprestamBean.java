@@ -16,6 +16,7 @@ public class EmprestamBean {
     
     private PessoasBean pessoa;
     private ExemplaresBean exemplar;
+    private LivrosBean livro;
 
     public EmprestamBean(long CPF, int codExemplar, String dataRetirada, String dataEntregue, String dataLimite) {
         this.CPF = CPF;
@@ -81,6 +82,14 @@ public class EmprestamBean {
         this.exemplar = exemplar;
     }
 
+    public LivrosBean getLivro() {
+        return livro;
+    }
+
+    public void setLivro(LivrosBean livro) {
+        this.livro = livro;
+    }
+
     @Override
     public String toString() {
         StringBuffer sb = new StringBuffer();
@@ -88,6 +97,8 @@ public class EmprestamBean {
                 " dataEntregue= " + dataEntregue + " dataLimite= " + dataLimite);
         if(pessoa!=null)
             sb.append(" nome= " + pessoa.getNome());
+        if(livro!=null)
+            sb.append(" livro= " + livro.getNomeLivro());
         return sb.toString();
     }
     

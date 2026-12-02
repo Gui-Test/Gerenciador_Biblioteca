@@ -45,4 +45,36 @@ public class EmprestamController {
             System.out.println(it.next().toString());
         }
     }
+    
+    public void deleteEmprestam(Connection con) throws SQLException {
+        Scanner input = new Scanner(System.in);
+        System.out.println("Insira os dados para localizar o Emprestimo: ");
+        System.out.print("CPF: ");
+        long CPF = input.nextLong();
+        System.out.print("CodExemplar: ");
+        int codExemplar = input.nextInt();
+        System.out.print("Data de Retirada: ");
+        String dataRetirada = input.next();
+   
+        EmprestamBean em = new EmprestamBean(CPF,codExemplar,dataRetirada,null,null);
+        EmprestamModel.delete(em, con);
+        System.out.println("Emprestimo deletado com sucesso!");
+    }
+    
+    public void updateEmprestam(Connection con) throws SQLException {
+        Scanner input = new Scanner(System.in);
+        System.out.println("Insira os dados para localizar o Emprestimo: ");
+        System.out.print("CPF: ");
+        long CPF = input.nextLong();
+        System.out.print("CodExemplar: ");
+        int codExemplar = input.nextInt();
+        System.out.print("Data de Retirada: ");
+        String dataRetirada = input.next();
+        System.out.print("Insira a data de devolucao do livro: ");
+        String dataEntrega = input.next();
+   
+        EmprestamBean em = new EmprestamBean(CPF,codExemplar,dataRetirada,dataEntrega,null);
+        EmprestamModel.update(em, con);
+        System.out.println("Emprestimo atualizado com sucesso!");
+    }
 }

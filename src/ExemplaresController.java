@@ -47,4 +47,12 @@ public class ExemplaresController {
         }
     }
     
+    void listarExemplaresDispo(Connection con) throws SQLException {
+        HashSet all = ExemplaresModel.listAllAvailable(con);
+        Iterator<ExemplaresBean> it = all.iterator();
+        while(it.hasNext()) {
+            System.out.println(it.next().toString());
+        }
+    }
+    
 }

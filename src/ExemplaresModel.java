@@ -42,4 +42,21 @@ public class ExemplaresModel {
             }
         return list;
     }
+    
+    static HashSet listAllAvailable(Connection con) throws SQLException {
+        Statement st;
+        HashSet list = new HashSet();
+            st = con.createStatement();
+            String sql = "SELECT ex.codExemplar,estado,dataAquisicao,l.codLivro,l.nomeLivro FROM Exemplares ex" 
+        +   " JOIN Emprestam em ON em.codExemplar=ex.codExemplar AND em.DataEntrega IS NOT NULL" 
+        +   " JOIN Livros l ON l.codLivro=ex.codLivro";
+            ResultSet result = st.executeQuery(sql);
+            while(result.next()) {
+                ExemplaresBean ex = new ExemplaresBean(result.getInt(1),result.getString(2),result.getString(3),result.getInt(4));
+                LivrosBean l = new LivrosBean(1,result.getString(5),1,1,1);
+                ex.setLivro(l);
+                list.add(ex);
+            }
+        return list;
+    }
 }

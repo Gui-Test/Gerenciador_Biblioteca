@@ -55,7 +55,13 @@ public class Principal {
                     case 15: new GenerosController().listarGeneros(con);
                             break;        
                     case 16: new LivrosController().listarLivros(con);
-                            break;        
+                            break; 
+                    case 17: new EmprestamController().updateEmprestam(con);
+                        break;
+                    case 18: new EmprestamController().deleteEmprestam(con);
+                        break;
+                    case 19: new ExemplaresController().listarExemplaresDispo(con);
+                        break;
                 }
             }catch(SQLException ex) {
                 //ex.printStackTrace();
@@ -64,8 +70,8 @@ public class Principal {
             }
             Scanner input = new Scanner(System.in);
             System.out.println(" ");
-            System.out.println("Digite qualquer simbolo para continuar...");
-            input.next();
+            //System.out.println("Digite qualquer simbolo para continuar...");
+            
         } while(op>0 && op<16);  
         con.close();
     }    
@@ -73,23 +79,18 @@ public class Principal {
     private static int menu() {
         System.out.println("");
         System.out.println("Informe o numero da opcao que desejas executar: ");
-        System.out.println("1 - Cadastrar Pessoa");
-        System.out.println("2 - Registrar Emprestimo");
-        System.out.println("3 - Adicionar Autor");
-        System.out.println("4 - Registrar Autoria");
-        System.out.println("5 - Adicionar Exemplar");
-        System.out.println("6 - Adicionar Editora");
-        System.out.println("7 - Adicionar Genero");
-        System.out.println("8 - Adicionar Livro");
-        System.out.println("//----------------------//");
-        System.out.println("9 - Exibir pessoas");
-        System.out.println("10 - Listar emprestimos");
-        System.out.println("11 - Listar Autores");
-        System.out.println("12 - Exibir Autoria");
-        System.out.println("13 - Listar Exemplares");
-        System.out.println("14 - Listar Editoras");
-        System.out.println("15 - Listar Generos");
-        System.out.println("16 - Listar Livros");
+        System.out.println("//--------------------------------------------------//");
+        System.out.println("1 - Cadastrar Pessoa            9 - Exibir pessoas");
+        System.out.println("2 - Registrar Emprestimo        10 - Listar Emprestimos(com Pessoas e Livros)");
+        System.out.println("3 - Adicionar Autor             11 - Listar Autores");
+        System.out.println("4 - Registrar Autoria           12 - Exibir Autoria");
+        System.out.println("5 - Adicionar Exemplar          13 - Listar todos os Exemplares");
+        System.out.println("6 - Adicionar Editora           14 - Listar Editoras");
+        System.out.println("7 - Adicionar Genero            15 - Listar Generos");
+        System.out.println("8 - Adicionar Livro             16 - Listar Livros");
+        System.out.println("17 - Entrega de Emprestimo      18 - Remover Emprestimo");
+        System.out.println("19 - Exibir Exemplares disponíveis");
+        System.out.println("//--------------------------------------------------//");
         System.out.println("Digite qualquer outro valor para sair");
         System.out.print("Sua opcao: ");
         Scanner input = new Scanner(System.in);
