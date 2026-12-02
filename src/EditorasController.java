@@ -26,8 +26,9 @@ public class EditorasController {
         System.out.println("Insira os dados para adicionar uma nova Editora: ");
         System.out.print("CNPJ: ");
         long CNPJ = input.nextLong();
+        input.nextLine();
         System.out.print("Nome da Editora: ");
-        String nomeEditora = input.next();
+        String nomeEditora = input.nextLine();
    
         EditorasBean e = new EditorasBean(CNPJ,nomeEditora);
         EditorasModel.create(e, con);

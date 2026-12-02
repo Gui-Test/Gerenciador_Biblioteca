@@ -26,8 +26,9 @@ public class PessoasController {
         System.out.println("Insira os dados para cadastrar uma Pessoa: ");
         System.out.print("CPF: ");
         long CPF = input.nextLong();
+        input.nextLine();
         System.out.print("Nome: ");
-        String nome = input.next();
+        String nome = input.nextLine();
         System.out.print("Telefone: ");
         long telefone = input.nextLong();
    

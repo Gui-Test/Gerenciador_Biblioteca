@@ -103,3 +103,31 @@ INSERT INTO Exemplares VALUES
 INSERT INTO Emprestam VALUES 
 	(11122233345, 2, '2026-11-30', '2026-12-15', null),
 	(61628789811 , 3, '2026-10-15', '2026-12-05', '2026-11-30');
+
+/*
+
+	(1,'John Teste',47)
+
+	(2,'TestEdit')
+
+	(4,'Fantasia' )
+
+	(4,'Arthur Morgan')
+	(5,'Rubra Rendecao')
+
+	(4,'O Livro dos Sonhos',2008,2,4)
+
+
+
+SELECT * FROM EMPRESTAM;
+
+SELECT ex.codExemplar,estado,dataAquisicao,l.codLivro,l.nomeLivro FROM Exemplares ex
+        JOIN Livros l ON l.codLivro=ex.codLivro
+EXCEPT
+SELECT ex.codExemplar,estado,dataAquisicao,l.codLivro,l.nomeLivro FROM Exemplares ex
+        RIGHT JOIN Emprestam em ON em.codExemplar=ex.codExemplar AND em.DataEntrega IS NULL 
+        JOIN Livros l ON l.codLivro=ex.codLivro;
+
+
+
+*/

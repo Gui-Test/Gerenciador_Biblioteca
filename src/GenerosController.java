@@ -26,8 +26,9 @@ public class GenerosController {
         System.out.println("Insira os dados para adicionar um novo Genero: ");
         System.out.print("CodGenero: ");
         int codGenero = input.nextInt();
+        input.nextLine();
         System.out.print("Nome Genero: ");
-        String nomeGenero = input.next();
+        String nomeGenero = input.nextLine();
    
         GenerosBean g = new GenerosBean(codGenero,nomeGenero);
         GenerosModel.create(g, con);

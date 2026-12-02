@@ -47,9 +47,12 @@ public class ExemplaresModel {
         Statement st;
         HashSet list = new HashSet();
             st = con.createStatement();
-            String sql = "SELECT ex.codExemplar,estado,dataAquisicao,l.codLivro,l.nomeLivro FROM Exemplares ex" 
-        +   " JOIN Emprestam em ON em.codExemplar=ex.codExemplar AND em.DataEntrega IS NOT NULL" 
-        +   " JOIN Livros l ON l.codLivro=ex.codLivro";
+            String sql = "SELECT ex.codExemplar,estado,dataAquisicao,l.codLivro,l.nomeLivro FROM Exemplares ex " +
+            "JOIN Livros l ON l.codLivro=ex.codLivro " +
+            "EXCEPT " +
+            "SELECT ex.codExemplar,estado,dataAquisicao,l.codLivro,l.nomeLivro FROM Exemplares ex " +
+            "RIGHT JOIN Emprestam em ON em.codExemplar=ex.codExemplar AND em.DataEntrega IS NULL " +
+            "JOIN Livros l ON l.codLivro=ex.codLivro;";
             ResultSet result = st.executeQuery(sql);
             while(result.next()) {
                 ExemplaresBean ex = new ExemplaresBean(result.getInt(1),result.getString(2),result.getString(3),result.getInt(4));
